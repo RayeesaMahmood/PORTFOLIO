@@ -34,6 +34,6 @@ Edit `resume.html` or `cv.html`, open it in Chrome, and use Print → Save as PD
 
 ## Contact
 
-- Email: rayeesamahmood8098@gmail.com
+- Email: rayeesamhamood8098@gmail.com
 - LinkedIn: [rayeesa-mahmood](https://www.linkedin.com/in/rayeesa-mahmood/)
 - GitHub: [@RayeesaMahmood](https://github.com/RayeesaMahmood)
