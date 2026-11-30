@@ -1,6 +1,6 @@
 # Rayeesa Mahmood — Portfolio
 
-Personal portfolio of Rayeesa Mahmood, full-stack developer and UI/UX designer in Hyderabad, India.
+Personal portfolio of Rayeesa Mahmood, full-stack developer and AI engineer in Hyderabad, India. Available for remote full-time and freelance work.
 
 **Live:** https://rayeesamahmood.github.io/PORTFOLIO/
 
@@ -9,7 +9,8 @@ Personal portfolio of Rayeesa Mahmood, full-stack developer and UI/UX designer i
 | File | What it is |
 | --- | --- |
 | `index.html` | The portfolio page |
-| `css/v2.css` | 3D, motion and layout layer on top of the original design |
+| `css/site.css` | All page styles in one file (dark + light themes, layout, motion) |
+| `js/project.js` | Optional: auto-lists public GitHub repos under More projects (not loaded; add `<script src="js/project.js" defer></script>` to turn it on) |
 | `js/fx.js` | Interactions and WebGL scenes (hero galaxy + AI core, toolkit sphere, contact globe) |
 | `js/three.min.js` | Three.js r160, self-hosted |
 | `resume.html` / `resume.pdf` | One-page résumé, readable online or as a PDF |
