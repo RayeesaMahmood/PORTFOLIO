@@ -9,15 +9,15 @@ Personal portfolio of Rayeesa Mahmood, full-stack developer and AI engineer in H
 | File | What it is |
 | --- | --- |
 | `index.html` | The portfolio page |
-| `css/site.css` | All page styles in one file (dark + light themes, layout, motion) |
-| `js/project.js` | Optional: auto-lists public GitHub repos under More projects (not loaded; add `<script src="js/project.js" defer></script>` to turn it on) |
-| `js/fx.js` | Interactions and WebGL scenes (hero galaxy + AI core, toolkit sphere, contact globe) |
-| `js/three.min.js` | Three.js r160, self-hosted |
+| `site.css` | All page styles in one file (dark + light themes, layout, motion) |
+| `project.js` | Optional: auto-lists public GitHub repos under More projects (not loaded; add `<script src="js/project.js" defer></script>` to turn it on) |
+| `fx.js` | Interactions and WebGL scenes (hero galaxy + AI core, toolkit sphere, contact globe) |
+| `three.min.js` | Three.js r160, self-hosted |
 | `resume.html` / `resume.pdf` | One-page résumé, readable online or as a PDF |
 | `cv.html` / `cv.pdf` | Full curriculum vitae |
-| `fonts/` | Self-hosted fonts (SIL Open Font License) |
+| `*.woff2`, `fonts.css` | Self-hosted fonts (SIL Open Font License) |
 
-No build step. Plain HTML, CSS and JavaScript served straight from GitHub Pages. Motion respects the "reduce motion" system setting, and the 3D scenes pause when they scroll off screen.
+All files sit in the top folder, so the GitHub web uploader works without folders. No build step. Plain HTML, CSS and JavaScript served straight from GitHub Pages. Motion respects the "reduce motion" system setting, and the 3D scenes pause when they scroll off screen.
 
 **Adding a photo:** put it at `images/profile.jpg` and uncomment the `<img>` line in the About section of `index.html`. Until then the About card shows an animated monogram.
 
